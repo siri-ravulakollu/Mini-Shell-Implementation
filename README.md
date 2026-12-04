@@ -36,7 +36,7 @@ Mini Shell is a command-line interpreter developed using C programming that simu
 ## Conclusion
 This project provides practical experience in developing a basic command-line shell and understanding the internal working of Linux process management and command execution.
 
-Developed by
+Developed by : 
 Ravulakollu shirisha
 
 Project :  Mini Shell Implementation 
