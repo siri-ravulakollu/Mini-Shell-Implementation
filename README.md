@@ -38,4 +38,5 @@ This project provides practical experience in developing a basic command-line sh
 
 Developed by
 Ravulakollu shirisha
-Project :  Mini Shell Implementation in C
+
+Project :  Mini Shell Implementation 
